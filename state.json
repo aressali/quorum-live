@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T08:43:22+00:00",
+ "guncelleme": "2026-12-08T20:57:54+00:00",
  "baslangic": 1000.0,
  "nakit": 708.14,
  "pozisyonlar": {},
@@ -12,7 +12,7 @@
  },
  "ayarlar": {
   "agresif_mod": "1",
-  "son_rotasyon": "2026-11-30T14:38:28.586084+00:00"
+  "son_rotasyon": "2026-12-08T20:57:54.411074+00:00"
  },
  "kararlar": [
   {
@@ -851,10 +851,6 @@
   }
  ],
  "snapshots": [
-  {
-   "zaman": "2026-09-25T08:13:28+00:00",
-   "toplam_deger": 1030.76
-  },
   {
    "zaman": "2026-09-25T14:13:05+00:00",
    "toplam_deger": 1021.11
@@ -2450,9 +2446,13 @@
   {
    "zaman": "2026-12-08T08:43:22+00:00",
    "toplam_deger": 708.14
+  },
+  {
+   "zaman": "2026-12-08T20:57:54+00:00",
+   "toplam_deger": 708.14
   }
  ],
  "piyasa": {
-  "acik": false
+  "acik": true
  }
 }
